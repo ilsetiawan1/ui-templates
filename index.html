@@ -5,17 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>UI Templates — Muhammad Ilham Setiawan</title>
   <meta name="description" content="Koleksi open-source UI Templates berbasis Semantic HTML5, Modern CSS3, dan Vanilla JS karya Muhammad Ilham Setiawan.">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231F3A32'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='18'%3EU%3C/text%3E%3C/svg%3E">
   <style>
     :root {
       color-scheme: light;
       --bg: #f8f8f6;
       --surface: #ffffff;
+      --surface-muted: #f1efea;
       --border: #e5e5e0;
       --text: #161614;
       --text-muted: #5c5c55;
-      --accent: #161614;
-      --radius: 12px;
-      --max-w: 960px;
+      --accent: #1f3a32;
+      --radius: 14px;
+      --max-w: 1080px;
     }
 
     *, *::before, *::after {
@@ -40,7 +42,7 @@
     }
 
     header {
-      padding-block: 4rem 2.5rem;
+      padding-block: 3.5rem 2.25rem;
       border-bottom: 1px solid var(--border);
     }
 
@@ -53,30 +55,111 @@
 
     .lead {
       margin: 0;
-      max-width: 60ch;
+      max-width: 62ch;
       color: var(--text-muted);
-      font-size: 1.05rem;
+      font-size: 1.025rem;
     }
 
     main {
       flex: 1;
-      padding-block: 3rem;
+      padding-block: 2.75rem 3.5rem;
     }
 
-    .empty-state {
+    .template-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
+      gap: 1.5rem;
+    }
+
+    .template-card {
       background: var(--surface);
-      border: 1px dashed var(--border);
+      border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 2.5rem 1.5rem;
-      text-align: center;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .template-thumb {
+      display: block;
+      aspect-ratio: 16 / 10;
+      background: var(--surface-muted);
+      overflow: hidden;
+    }
+
+    .template-thumb img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.3s ease;
+    }
+
+    .template-card:hover .template-thumb img {
+      transform: scale(1.02);
+    }
+
+    .template-body {
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      flex: 1;
+    }
+
+    .template-meta {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
       color: var(--text-muted);
     }
 
-    .empty-state strong {
-      display: block;
+    .template-title {
+      margin: 0;
+      font-size: 1.15rem;
+      line-height: 1.25;
+    }
+
+    .template-desc {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+    }
+
+    .template-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+      margin-top: auto;
+      padding-top: 0.85rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 0 1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border);
       color: var(--text);
-      font-size: 1.05rem;
-      margin-bottom: 0.35rem;
+      background: var(--surface);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #f7f6f2;
+    }
+
+    .btn:focus-visible,
+    footer a:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
     }
 
     footer {
@@ -91,10 +174,10 @@
       text-underline-offset: 3px;
     }
 
-    footer a:focus-visible {
-      outline: 2px solid var(--accent);
-      outline-offset: 3px;
-      border-radius: 4px;
+    @media (prefers-reduced-motion: reduce) {
+      .template-thumb img {
+        transition: none;
+      }
     }
   </style>
 </head>
@@ -110,9 +193,29 @@
 
   <main>
     <div class="container">
-      <section class="empty-state" aria-label="Daftar template">
-        <strong>Template pertama sedang disiapkan</strong>
-        <span>Setiap template yang dirilis akan tampil di sini beserta tautan Live Preview dan dokumentasi DESIGN.md.</span>
+      <section class="template-grid" aria-label="Daftar template">
+        <article class="template-card">
+          <a class="template-thumb" href="./01-furniture-interior/">
+            <img
+              src="./01-furniture-interior/preview.webp"
+              alt="Pratinjau template Nara Living Furniture and Interior Catalog"
+              width="1200"
+              height="750"
+              decoding="async"
+            >
+          </a>
+          <div class="template-body">
+            <span class="template-meta">01 · Furniture &amp; Interior Catalog</span>
+            <h2 class="template-title">Nara Living</h2>
+            <p class="template-desc">
+              Katalog furnitur &amp; interior editorial dengan filter kategori, pencarian real-time, pemilih material swatch, quick-view dialog native, dan form konsultasi showroom.
+            </p>
+            <div class="template-actions">
+              <a class="btn btn-primary" href="./01-furniture-interior/">Live Preview</a>
+              <a class="btn" href="./01-furniture-interior/DESIGN.md">DESIGN.md</a>
+            </div>
+          </div>
+        </article>
       </section>
     </div>
   </main>
