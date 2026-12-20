@@ -1,56 +1,30 @@
-# UI Templates Collection
+# UI Templates
 
-Koleksi *open-source* UI Templates siap pakai karya **Muhammad Ilham Setiawan** ([lamcodes.my.id](https://lamcodes.my.id)).
+A curated open-source collection of self-contained UI templates crafted with **Semantic HTML5**, **Modern CSS3**, and **Pure Vanilla JavaScript** — zero frameworks, zero bundlers, and zero external library dependencies.
 
-Setiap template berdiri mandiri (*self-contained*), dibangun dengan **Semantic HTML5**, **Modern CSS3** (`:root` custom properties, Grid, Flexbox, Container Queries), dan **Pure Vanilla JS** — tanpa framework, tanpa bundler, dan tanpa CDN library eksternal — lengkap dengan spesifikasi design system (`DESIGN.md`).
+Every template ships with a synchronized `DESIGN.md` specification detailing its color tokens, typography scale, layout breakpoints, component states, and accessibility standards for both developers and AI coding agents.
 
 ---
 
-## Katalog Template
+## Templates
 
-| No | Nama Template | Kategori | Preview | Design System |
+| # | Template | Category | Preview | Design System |
 | :-: | :--- | :--- | :---: | :---: |
-| — | *Belum ada template* | — | — | — |
+| 01 | **Nara Living** (`01-furniture-interior`) | Furniture & Interior Catalog | [Live Preview](./01-furniture-interior/) | [DESIGN.md](./01-furniture-interior/DESIGN.md) |
 
 ---
 
-## Struktur Repositori
+## Standards
 
-```text
-ui-templates/
-├── README.md                  # Katalog seluruh template
-├── LICENSE                    # Lisensi MIT
-├── index.html                 # Halaman indeks katalog statis
-└── NN-<slug-template>/
-    ├── index.html             # Markup semantik & aksesibel
-    ├── style.css              # Design tokens (:root) & styling responsif
-    ├── script.js              # Interaksi DOM ringan & scroll-reveal
-    ├── preview.webp           # Screenshot pratinjau (< 150 KB)
-    └── DESIGN.md              # Dokumentasi sistem desain template
-```
+- **Zero Dependencies:** Pure HTML5, modern CSS custom properties, Grid/Flexbox, and Vanilla JS.
+- **Design System Included:** Every template includes a complete `DESIGN.md` synced 1-to-1 with its `:root` tokens.
+- **Responsive & Accessible:** Designed across Mobile (`390px`), Tablet (`834px`), and Desktop (`1440px`) with WCAG AA contrast, `:focus-visible` states, and `prefers-reduced-motion` support.
+- **Performance First:** Lightweight WebP assets, inline SVG icons, and GPU-only transitions.
 
 ---
 
-## Cara Menjalankan Lokal
+## Author & License
 
-Karena seluruh template bersifat statis tanpa build step:
+Crafted by **Muhammad Ilham Setiawan** — [lamcodes.my.id](https://lamcodes.my.id)
 
-1. Clone repositori ini.
-2. Buka langsung `index.html` atau `NN-<slug-template>/index.html` melalui local server (misalnya VS Code Live Server atau `npx serve .`).
-
----
-
-## Deployment (Vercel)
-
-Repositori ini cukup di-deploy **1 kali** di Vercel dengan **Framework Preset: `Other`** (tanpa build command dan tanpa output directory).
-
-Setiap folder template otomatis dapat diakses lewat subpath masing-masing:
-
-- Katalog utama: `https://<domain-vercel>/`
-- Template spesifik: `https://<domain-vercel>/01-<slug-template>/`
-
----
-
-## Lisensi
-
-Open-source untuk keperluan belajar, referensi, maupun penggunaan proyek.
+Released under the [MIT License](./LICENSE).
