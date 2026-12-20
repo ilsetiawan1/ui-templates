@@ -1,25 +1,11 @@
 # DESIGN.md — Nara Living (`01-furniture-interior`)
 
-> **Design Source of Truth:** 100% sinkron dengan FigCraft MCP (`docs/01-furniture-interior/furniture-interior.figcraft`) dan [style.css](./style.css).
+> **Design Source of Truth:** 100% sinkron dengan [style.css](./style.css) dan [index.html](./index.html).
 
 ## 1. Overview & Design Direction
 - **Template:** `01-furniture-interior` — **Nara Living** (*Bespoke Furniture & Interior Catalog*)
 - **Target Use Case:** Sistem informasi katalog furnitur & interior statis tanpa payment gateway — mencakup eksplorasi kategori ruang, pencarian & filter produk *real-time*, pemilih variasi material (*color swatches*), detail produk via `<dialog>` native, dan formulir permintaan konsultasi showroom.
-- **Visual Direction:** Warm architectural editorial — memadukan tipografi kontras (*Bold Sans + Italic Serif*), permukaan *Warm Alabaster* & *Warm Stone* yang bernapas (*airy*), serta satu warna aksen dominan *Deep Forest Pine* (`#1F3A32`) pada momen aksi utama dan banner editorial.
-
-### FigCraft Page & Frame Map
-- **File:** `docs/01-furniture-interior/furniture-interior.figcraft`
-- **Page `Components` (`pageId: 1`):**
-  - `Nara Living - Components Board` — Frame ID `2` (`1440px` wide)
-    - `01. Color Tokens` (ID `7`)
-    - `02. Typography Scale` (ID `51`)
-    - `03. Buttons & Actions` (ID `68`)
-    - `04. Form Inputs & Controls` (ID `93`)
-    - `05. Core UI Blocks` (ID `128`) — Navbar (`130`), Category Card (`140`), Product Card (`146`), Product Quick-View Dialog (`159`)
-- **Page `Pages` (`pageId: 168`):**
-  - `Nara Living - (Mobile 390x844)` — Frame ID `169` (`390px`)
-  - `Nara Living - (Tablet 834x1194)` — Frame ID `254` (`834px`)
-  - `Nara Living - (Desktop 1440x900)` — Frame ID `357` (`1440px`)
+- **Visual Direction:** Warm architectural editorial — memadukan tipografi kontras (*Medium Sans + Italic Serif*), permukaan *Warm Alabaster* & *Warm Stone* yang bernapas (*airy*), serta satu warna aksen dominan *Deep Forest Pine* (`#1F3A32`) pada momen aksi utama dan banner editorial.
 
 ---
 

@@ -1,7 +1,6 @@
 /*
  * 01-furniture-interior — Nara Living
- * 100% synced with FigCraft MCP (docs/01-furniture-interior/furniture-interior.figcraft)
- * and DESIGN.md.
+ * Design tokens (:root) and responsive layout rules synced 1-to-1 with DESIGN.md.
  */
 
 :root {
