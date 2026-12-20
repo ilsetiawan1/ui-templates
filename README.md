@@ -10,7 +10,7 @@ Every template ships with a synchronized `DESIGN.md` specification detailing its
 
 | # | Template | Category | Preview | Design System |
 | :-: | :--- | :--- | :---: | :---: |
-| 01 | **Nara Living** (`01-furniture-interior`) | Furniture & Interior Catalog | [Live Preview](./01-furniture-interior/) | [DESIGN.md](./01-furniture-interior/DESIGN.md) |
+| 01 | [**Nara Living**](./01-furniture-interior/) (`01-furniture-interior`) | Furniture & Interior Catalog | [Live Preview](https://ui-templates-eight.vercel.app/01-furniture-interior/) | [DESIGN.md](./01-furniture-interior/DESIGN.md) |
 
 ---
 
